@@ -5,36 +5,36 @@
 
   const MEALS = [
     // Rice & Noodles
-    { id: 'chicken-rice',     name: 'Hainanese Chicken Rice',       category: 'Rice & Noodles',    emoji: '🍚', cal: 607, carbs: 74, protein: 32, fat: 18, satFat:  4, sodium:  980, sugar:  3, serving: '1 plate (~450g)' },
+    { id: 'chicken-rice',     name: 'Hainanese Chicken Rice',       category: 'Rice & Noodles',    emoji: '🍚', cal: 607, carbs: 74, protein: 32, fat: 20, satFat:  4, sodium: 1050, sugar:  3, serving: '1 plate (~450g)' },
     { id: 'char-kway-teow',   name: 'Char Kway Teow',               category: 'Rice & Noodles',    emoji: '🍜', cal: 743, carbs: 89, protein: 26, fat: 30, satFat: 10, sodium: 1680, sugar:  6, serving: '1 plate (~400g)' },
     { id: 'laksa',            name: 'Laksa (Katong)',                category: 'Rice & Noodles',    emoji: '🍲', cal: 590, carbs: 60, protein: 24, fat: 27, satFat: 14, sodium: 1490, sugar:  5, serving: '1 bowl (~500g)' },
-    { id: 'nasi-lemak',       name: 'Nasi Lemak',                   category: 'Rice & Noodles',    emoji: '🍛', cal: 494, carbs: 55, protein: 18, fat: 22, satFat: 10, sodium:  880, sugar:  4, serving: '1 set (~380g)' },
+    { id: 'nasi-lemak',       name: 'Nasi Lemak',                   category: 'Rice & Noodles',    emoji: '🍛', cal: 494, carbs: 55, protein: 18, fat: 22, satFat: 10, sodium:  960, sugar:  4, serving: '1 set (~380g)' },
     { id: 'wanton-mee-dry',   name: 'Wanton Mee (Dry)',             category: 'Rice & Noodles',    emoji: '🍝', cal: 508, carbs: 68, protein: 22, fat: 15, satFat:  4, sodium: 1320, sugar:  7, serving: '1 plate (~350g)' },
     { id: 'wanton-mee-soup',  name: 'Wanton Mee (Soup)',            category: 'Rice & Noodles',    emoji: '🍜', cal: 430, carbs: 60, protein: 20, fat: 11, satFat:  3, sodium: 1450, sugar:  4, serving: '1 bowl (~400g)' },
     { id: 'fried-rice',       name: 'Egg Fried Rice',               category: 'Rice & Noodles',    emoji: '🍳', cal: 625, carbs: 80, protein: 18, fat: 24, satFat:  5, sodium: 1240, sugar:  2, serving: '1 plate (~400g)' },
     { id: 'bak-chor-mee',     name: 'Bak Chor Mee (Dry)',           category: 'Rice & Noodles',    emoji: '🍜', cal: 520, carbs: 65, protein: 24, fat: 17, satFat:  4, sodium: 1350, sugar:  5, serving: '1 plate (~350g)' },
-    { id: 'hokkien-mee',      name: 'Hokkien Mee',                  category: 'Rice & Noodles',    emoji: '🦐', cal: 670, carbs: 82, protein: 28, fat: 22, satFat:  6, sodium: 1580, sugar:  4, serving: '1 plate (~400g)' },
-    { id: 'mee-rebus',        name: 'Mee Rebus',                    category: 'Rice & Noodles',    emoji: '🍜', cal: 498, carbs: 72, protein: 20, fat: 12, satFat:  4, sodium: 1100, sugar: 10, serving: '1 plate (~400g)' },
-    { id: 'mee-goreng',       name: 'Mee Goreng (Malay)',           category: 'Rice & Noodles',    emoji: '🍜', cal: 660, carbs: 85, protein: 22, fat: 22, satFat:  6, sodium: 1500, sugar:  8, serving: '1 plate (~400g)' },
+    { id: 'hokkien-mee',      name: 'Hokkien Mee',                  category: 'Rice & Noodles',    emoji: '🦐', cal: 670, carbs: 82, protein: 28, fat: 25, satFat:  6, sodium: 1580, sugar:  4, serving: '1 plate (~400g)' },
+    { id: 'mee-rebus',        name: 'Mee Rebus',                    category: 'Rice & Noodles',    emoji: '🍜', cal: 498, carbs: 72, protein: 20, fat: 14, satFat:  4, sodium: 1100, sugar: 10, serving: '1 plate (~400g)' },
+    { id: 'mee-goreng',       name: 'Mee Goreng (Malay)',           category: 'Rice & Noodles',    emoji: '🍜', cal: 660, carbs: 85, protein: 22, fat: 26, satFat:  6, sodium: 1500, sugar:  8, serving: '1 plate (~400g)' },
     { id: 'prawn-noodles',    name: 'Prawn Noodles (Soup)',         category: 'Rice & Noodles',    emoji: '🦐', cal: 440, carbs: 52, protein: 26, fat: 12, satFat:  3, sodium: 1620, sugar:  2, serving: '1 bowl (~500g)' },
-    { id: 'lor-mee',          name: 'Lor Mee',                      category: 'Rice & Noodles',    emoji: '🍜', cal: 510, carbs: 70, protein: 22, fat: 13, satFat:  4, sodium: 1400, sugar:  6, serving: '1 bowl (~450g)' },
-    { id: 'economy-rice',     name: 'Economy Rice (2 veg, 1 meat)', category: 'Rice & Noodles',    emoji: '🍚', cal: 580, carbs: 72, protein: 22, fat: 20, satFat:  6, sodium:  920, sugar:  3, serving: '1 plate (~400g)' },
+    { id: 'lor-mee',          name: 'Lor Mee',                      category: 'Rice & Noodles',    emoji: '🍜', cal: 510, carbs: 70, protein: 22, fat: 16, satFat:  4, sodium: 1400, sugar:  6, serving: '1 bowl (~450g)' },
+    { id: 'economy-rice',     name: 'Economy Rice (2 veg, 1 meat)', category: 'Rice & Noodles',    emoji: '🍚', cal: 580, carbs: 72, protein: 22, fat: 23, satFat:  6, sodium: 1100, sugar:  3, serving: '1 plate (~400g)' },
     { id: 'mixed-veg-rice',   name: 'Mixed Veg Rice (3 veg)',       category: 'Rice & Noodles',    emoji: '🥦', cal: 460, carbs: 75, protein: 14, fat: 10, satFat:  2, sodium:  760, sugar:  3, serving: '1 plate (~400g)' },
 
     // Bread & Indian
     { id: 'roti-prata-plain', name: 'Roti Prata (Plain, 2 pcs)',    category: 'Bread & Indian',    emoji: '🫓', cal: 408, carbs: 52, protein: 10, fat: 18, satFat:  9, sodium:  580, sugar:  3, serving: '2 pieces + curry' },
     { id: 'roti-prata-egg',   name: 'Roti Prata (Egg, 1 pc)',       category: 'Bread & Indian',    emoji: '🫓', cal: 310, carbs: 34, protein: 10, fat: 15, satFat:  8, sodium:  520, sugar:  2, serving: '1 piece + curry' },
     { id: 'thosai',           name: 'Thosai (Plain)',               category: 'Bread & Indian',    emoji: '🥞', cal: 210, carbs: 38, protein:  6, fat:  4, satFat:  1, sodium:  340, sugar:  1, serving: '1 piece (~120g)' },
-    { id: 'naan',             name: 'Naan with Curry',              category: 'Bread & Indian',    emoji: '🫓', cal: 490, carbs: 65, protein: 16, fat: 16, satFat:  6, sodium:  820, sugar:  5, serving: '1 naan + curry' },
+    { id: 'naan',             name: 'Naan with Curry',              category: 'Bread & Indian',    emoji: '🫓', cal: 490, carbs: 65, protein: 16, fat: 18, satFat:  6, sodium:  820, sugar:  5, serving: '1 naan + curry' },
     { id: 'murtabak',         name: 'Murtabak (Mutton)',            category: 'Bread & Indian',    emoji: '🥙', cal: 620, carbs: 58, protein: 28, fat: 29, satFat: 12, sodium: 1060, sugar:  4, serving: '1 piece (~300g)' },
-    { id: 'briyani-chicken',  name: 'Chicken Briyani',              category: 'Bread & Indian',    emoji: '🍛', cal: 710, carbs: 82, protein: 34, fat: 24, satFat:  8, sodium: 1150, sugar:  5, serving: '1 plate (~500g)' },
+    { id: 'briyani-chicken',  name: 'Chicken Briyani',              category: 'Bread & Indian',    emoji: '🍛', cal: 710, carbs: 82, protein: 34, fat: 27, satFat:  8, sodium: 1300, sugar:  5, serving: '1 plate (~500g)' },
 
     // Soups & Porridge
     { id: 'bak-kut-teh',      name: 'Bak Kut Teh',                 category: 'Soups & Porridge',  emoji: '🍖', cal: 420, carbs: 12, protein: 32, fat: 26, satFat: 10, sodium: 1350, sugar:  1, serving: '1 bowl ribs + broth' },
     { id: 'fish-ball-soup',   name: 'Fish Ball Soup Noodles',       category: 'Soups & Porridge',  emoji: '🐟', cal: 370, carbs: 52, protein: 22, fat:  6, satFat:  1, sodium: 1280, sugar:  2, serving: '1 bowl (~450g)' },
-    { id: 'yong-tau-foo',     name: 'Yong Tau Foo (Soup, 5 pcs)',   category: 'Soups & Porridge',  emoji: '🥟', cal: 310, carbs: 38, protein: 20, fat:  6, satFat:  2, sodium:  980, sugar:  3, serving: '5 pieces + noodles' },
-    { id: 'congee',           name: 'Congee (w/ accompaniments)',   category: 'Soups & Porridge',  emoji: '🥣', cal: 290, carbs: 48, protein: 14, fat:  5, satFat:  1, sodium:  740, sugar:  1, serving: '1 bowl (~400g)' },
-    { id: 'sup-tulang',       name: 'Sup Tulang (Mutton Bone Soup)',category: 'Soups & Porridge',  emoji: '🦴', cal: 380, carbs:  8, protein: 28, fat: 24, satFat: 11, sodium: 1180, sugar:  1, serving: '1 bowl (~400g)' },
+    { id: 'yong-tau-foo',     name: 'Yong Tau Foo (Soup, 5 pcs)',   category: 'Soups & Porridge',  emoji: '🥟', cal: 310, carbs: 38, protein: 20, fat:  9, satFat:  2, sodium:  980, sugar:  3, serving: '5 pieces + noodles' },
+    { id: 'congee',           name: 'Congee (w/ accompaniments)',   category: 'Soups & Porridge',  emoji: '🥣', cal: 290, carbs: 48, protein: 14, fat:  5, satFat:  1, sodium:  900, sugar:  1, serving: '1 bowl (~400g)' },
+    { id: 'sup-tulang',       name: 'Sup Tulang (Mutton Bone Soup)',category: 'Soups & Porridge',  emoji: '🦴', cal: 380, carbs:  8, protein: 28, fat: 24, satFat: 11, sodium: 1420, sugar:  1, serving: '1 bowl (~400g)' },
     { id: 'satay-bee-hoon',   name: 'Satay Bee Hoon',               category: 'Soups & Porridge',  emoji: '🍢', cal: 545, carbs: 68, protein: 22, fat: 19, satFat:  6, sodium: 1050, sugar:  8, serving: '1 plate (~380g)' },
 
     // Snacks & Sides
@@ -579,9 +579,10 @@
     }
     state.showdown.phase = 'result';
     saveShowdownState();
+    // Briefly reveal calories on the cards, then transition to result screen
     const comboRowEl = document.getElementById('sdComboRow');
     if (comboRowEl) comboRowEl.classList.add('sd-reveal-cal');
-    renderShowdownResult(score);
+    setTimeout(() => renderShowdownResult(score), 700);
   }
 
   function renderShowdownResult(score) {
@@ -623,7 +624,7 @@
         </div>`;
     }
 
-    document.getElementById('sdResultBox').innerHTML = `
+    document.getElementById('sdModalContent').innerHTML = `
       <h2>${heading}</h2>
       <div class="sd-score-line">You got <strong>${score}/3</strong> correct${isPerfect ? ' — flawless!' : ''}</div>
       <div class="sd-result-rows">${resultRowsHtml}</div>
@@ -633,41 +634,74 @@
         <button class="btn btn-secondary" id="sdCloseBtn">Close</button>
       </div>`;
 
-    document.getElementById('sdResultOverlay').classList.remove('hidden');
     document.getElementById('sdPlayAgainBtn').addEventListener('click', () => {
-      document.getElementById('sdResultOverlay').classList.add('hidden');
-      generateShowdown(); renderShowdown();
-      document.getElementById('sdComboRow').classList.remove('sd-reveal-cal');
-      const sb = document.getElementById('sdSubmitBtn');
-      if (sb) { sb.classList.remove('hidden'); sb.disabled = true; }
-      document.getElementById('sdNewBtn').textContent = '↺ Restart';
+      generateShowdown();
+      renderShowdownModalContent();
     });
-    document.getElementById('sdCloseBtn').addEventListener('click', () => {
-      document.getElementById('sdResultOverlay').classList.add('hidden');
-      state.showdown.phase = 'idle';
-    });
+    document.getElementById('sdCloseBtn').addEventListener('click', closeShowdownModal);
   }
 
   function renderShowdownIdleState() {
     const sdSection = document.getElementById('sdSection');
     if (!sdSection) return;
+    const sd = state.showdown;
+    const streakHtml = sd.streak > 0
+      ? `🔥 Streak: <strong>${sd.streak}</strong>`
+      : `Best: <strong>${sd.bestStreak}</strong>`;
     sdSection.innerHTML = `
-      <div class="sd-header">
+      <div class="sd-teaser-header">
         <span class="sd-title">⚔️ Meal Showdown</span>
-        <span class="sd-streak-display" id="sdStreakInline">Best: <strong>${state.showdown.bestStreak}</strong></span>
+        <span class="sd-streak-display">${streakHtml}</span>
       </div>
-      <p class="sd-description">3 random hawker meals are generated. Rank them from <strong>healthiest</strong> to <strong>least healthy</strong>!</p>
+      <p class="sd-description">Rank 3 random hawker bundles from <strong>healthiest</strong> to <strong>least healthy</strong> and test your nutrition knowledge!</p>
+      <div class="sd-teaser-stats">
+        <span>🎮 Played: <strong>${sd.totalPlayed}</strong></span>
+        <span>🎯 Perfect: <strong>${sd.totalCorrect3}</strong></span>
+        <span>🏆 Best: <strong>${sd.bestStreak}</strong></span>
+      </div>
+      <button class="btn btn-primary sd-play-btn" id="sdPlayBtn">⚔️ Play Showdown</button>`;
+
+    document.getElementById('sdPlayBtn').addEventListener('click', () => {
+      generateShowdown();
+      openShowdownModal();
+    });
+  }
+
+  function openShowdownModal() {
+    document.getElementById('sdModal').classList.remove('hidden');
+    document.body.classList.add('sd-modal-open');
+    renderShowdownModalContent();
+  }
+
+  function closeShowdownModal() {
+    document.getElementById('sdModal').classList.add('hidden');
+    document.body.classList.remove('sd-modal-open');
+    state.showdown.phase = 'idle';
+    renderShowdownIdleState();
+  }
+
+  function renderShowdownModalContent() {
+    const { streak, bestStreak } = state.showdown;
+    const content = document.getElementById('sdModalContent');
+    content.innerHTML = `
+      <div class="sd-modal-hdr">
+        <div>
+          <div class="sd-title">⚔️ Meal Showdown</div>
+          <div class="sd-modal-sub">Rank from <strong>healthiest 🥇</strong> to <strong>least healthy 🥉</strong></div>
+        </div>
+        <div class="sd-streak-display" id="sdStreakInline">${streak > 0 ? `🔥 Streak: <strong>${streak}</strong>` : `Best: <strong>${bestStreak}</strong>`}</div>
+      </div>
       <div class="sd-combo-row" id="sdComboRow"></div>
       <div class="sd-submit-row">
-        <button class="btn btn-primary" id="sdNewBtn">▶ New Showdown</button>
-        <button class="btn btn-success hidden" id="sdSubmitBtn" disabled>Submit Ranking</button>
+        <button class="btn btn-secondary" id="sdNewBtn">↺ New</button>
+        <button class="btn btn-success" id="sdSubmitBtn" disabled>Submit Ranking</button>
       </div>`;
 
+    renderShowdown();
+
     document.getElementById('sdNewBtn').addEventListener('click', () => {
-      generateShowdown(); renderShowdown();
-      document.getElementById('sdComboRow').classList.remove('sd-reveal-cal');
-      document.getElementById('sdSubmitBtn').classList.remove('hidden');
-      document.getElementById('sdNewBtn').textContent = '↺ Restart';
+      generateShowdown();
+      renderShowdownModalContent();
     });
     document.getElementById('sdComboRow').addEventListener('click', e => {
       const btn = e.target.closest('[data-card][data-rank]');
@@ -681,6 +715,11 @@
   function initShowdown() {
     loadShowdownState();
     renderShowdownIdleState();
+    // Wire persistent modal close handlers (backdrop click and × button)
+    document.getElementById('sdModalClose').addEventListener('click', closeShowdownModal);
+    document.getElementById('sdModal').addEventListener('click', e => {
+      if (e.target === document.getElementById('sdModal')) closeShowdownModal();
+    });
   }
 
   // ── 9. INIT ───────────────────────────────────────────────────────────────
