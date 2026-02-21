@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Singapore Food Simulator</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
 </head>
 <body>
   <div id="app">
@@ -17,51 +17,58 @@
 
     <main id="foodApp">
 
-      <!-- Slot Tabs -->
-      <div class="card food-slot-tabs" id="foodSlotTabs"></div>
-
-      <!-- Meal Selector -->
-      <div class="card" id="foodSelectorCard">
-        <div class="food-category-row" id="foodCategoryRow"></div>
-        <div class="food-meal-grid" id="foodMealGrid"></div>
-      </div>
-
-      <!-- Today's Tray -->
-      <div class="card" id="foodTrayCard">
-        <div class="food-section-title">🧺 Today's Tray</div>
-        <div id="foodTray"></div>
-      </div>
-
-      <!-- Nutrition Summary -->
-      <div class="card" id="foodSummaryCard">
-        <div class="food-section-title">📊 Daily Nutrition vs MOH Guidelines</div>
-        <div class="food-cal-hero">
-          <span class="food-cal-hero-num" id="foodCalHero">0</span>
-          <span class="food-cal-hero-unit">kcal</span>
-          <span class="food-cal-hero-limit">/ 2,000 kcal daily</span>
-        </div>
-        <div id="foodSummaryBars"></div>
-        <div class="food-moh-note">
-          Based on Singapore Health Promotion Board (HPB) guidelines for an average adult.<br>
-          Individual needs vary by age, sex, and activity level.
+      <!-- LEFT PANEL: Meal Selector -->
+      <div id="foodLeftPanel">
+        <div class="card" id="foodSelectorCard">
+          <div class="food-category-row" id="foodCategoryRow"></div>
+          <div class="food-meal-grid" id="foodMealGrid"></div>
         </div>
       </div>
 
-      <!-- Education Panel -->
-      <div class="card" id="foodEduCard">
-        <button class="food-edu-toggle" id="foodEduToggle">
-          <span id="foodEduArrow">▶</span> Nutrition Tips &amp; Insights
-        </button>
-        <div id="foodEduBody" class="hidden"></div>
-      </div>
+      <!-- RIGHT PANEL: Tray + Summary + Showdown -->
+      <div id="foodRightPanel">
 
-      <!-- Meal Showdown -->
-      <div class="card" id="sdSection"></div>
+        <!-- Slot Tabs -->
+        <div class="card food-slot-tabs" id="foodSlotTabs"></div>
 
-      <!-- Actions -->
-      <div class="food-actions">
-        <button class="btn btn-secondary" id="foodResetBtn">Clear All</button>
-      </div>
+        <!-- Today's Tray -->
+        <div class="card" id="foodTrayCard">
+          <div class="food-section-title">🧺 Today's Tray</div>
+          <div id="foodTray"></div>
+        </div>
+
+        <!-- Nutrition Summary -->
+        <div class="card" id="foodSummaryCard">
+          <div class="food-section-title">📊 Daily Nutrition vs MOH Guidelines</div>
+          <div class="food-cal-hero">
+            <span class="food-cal-hero-num" id="foodCalHero">0</span>
+            <span class="food-cal-hero-unit">kcal</span>
+            <span class="food-cal-hero-limit">/ 2,000 kcal daily</span>
+          </div>
+          <div id="foodSummaryBars"></div>
+          <div class="food-moh-note">
+            Based on Singapore Health Promotion Board (HPB) guidelines for an average adult.<br>
+            Individual needs vary by age, sex, and activity level.
+          </div>
+        </div>
+
+        <!-- Education Panel -->
+        <div class="card" id="foodEduCard">
+          <button class="food-edu-toggle" id="foodEduToggle">
+            <span id="foodEduArrow">▶</span> Nutrition Tips &amp; Insights
+          </button>
+          <div id="foodEduBody" class="hidden"></div>
+        </div>
+
+        <!-- Meal Showdown -->
+        <div class="card" id="sdSection"></div>
+
+        <!-- Actions -->
+        <div class="food-actions">
+          <button class="btn btn-secondary" id="foodResetBtn">Clear All</button>
+        </div>
+
+      </div><!-- /foodRightPanel -->
 
     </main>
   </div>

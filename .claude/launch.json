@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "food-simulator",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-l", "3001", "/Users/joseph/Documents/Claude/Food-Simulator"],
+      "port": 3001
+    }
+  ]
+}
